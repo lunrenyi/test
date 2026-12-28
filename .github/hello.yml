@@ -1,0 +1,11 @@
+# .github/workflows/hello.yml
+name: Hello
+on: [push]
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: x-cmd/action@main
+        with:
+          code: x cowsay "hello from x-cmd"
+          
